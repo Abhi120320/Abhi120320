@@ -135,16 +135,6 @@
 
 ---
 
-# 🐍 Contribution Snake
-
-<div align="center">
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Abhi120320/Abhi120320/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
 # 📌 GitHub Profile Summary
 
 <div align="center">
