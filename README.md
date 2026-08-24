@@ -80,19 +80,6 @@
 
 ---
 
-# 🚀 Featured Projects
-
-| Project              | Description                                       |
-| -------------------- | ------------------------------------------------- |
-| 🤝 **FairHire**      | AI-powered fair & explainable resume screening    |
-| 🔗 **NexLink**       | AI-powered hiring & candidate networking platform |
-| 📚 **StudyBuddy AI** | AI-powered study assistant for students           |
-| 🗣️ **Awaaz AI**     | Hand-gesture to voice accessibility system        |
-| ⚖️ **Nyay.ai**       | Digital platform for court workflow management    |
-| ⚡ **Savera**         | Utility data intelligence & real-time insights    |
-
----
-
 # 📊 GitHub Statistics
 
 <div align="center">
