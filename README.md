@@ -4,6 +4,12 @@
 
 🎓 **CSE (AI & ML) Undergraduate** passionate about building practical solutions and learning through real-world projects.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="Abhi120320's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 * 🚀 Building **mini projects, full-stack applications & AI-powered solutions**
 * ⚡ Actively participating in **hackathons & technical events**
 * 👨🏻‍💻 Interested in **Backend & Full-Stack Development**
